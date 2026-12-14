@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>疯狂家族俱乐部_亲子家庭成长社群_疯狂家族俱乐部活动报名</title>
+<meta name="description" content="疯狂家族俱乐部是面向家庭的城市成长社群，提供亲子活动、家长课堂、家庭手作与城市探索项目，全年开设会员制营期。">
+<meta name="keywords" content="疯狂家族俱乐部,亲子活动,家庭成长,城市探索,家长课堂">
+<link rel="canonical" href="https://www.fengkuangjiazhu.com/">
+<meta property="og:title" content="疯狂家族俱乐部_亲子家庭成长社群">
+<meta property="og:description" content="疯狂家族俱乐部以家庭为单位，组织亲子活动、家长课堂与城市探索，让陪伴成为家庭习惯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2ba39b;
+  --brand-3:#f4a259;
+  --ink:#1c2b2a;
+  --ink-2:#40585a;
+  --muted:#6b8385;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dfe9e8;
+  --shadow:0 10px 30px rgba(31,111,107,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.2rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(43,163,155,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.92rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);padding:.5rem .75rem;border-radius:9px;font-size:.96rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e6f3f1;color:var(--brand);text-decoration:none}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand-3);color:#42270a;font-weight:700;border:0;border-radius:10px;
+  padding:.55rem 1rem;cursor:pointer;font-size:.94rem;transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(244,162,89,.4)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#12433f 0%,#1f6f6b 48%,#2ba39b 100%);
+  color:#eafaf8;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(244,162,89,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.85rem,4vw,3rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd7a6}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#d5f0ed;max-width:34em;margin:0 0 1.6rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.85rem;color:#eafaf8;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:12px;padding:.85rem 1.5rem;font-weight:700;font-size:1rem;
+  border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#3d2405}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eafaf8;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0 2.6rem;
+}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem .9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd7a6}
+.hero-stats small{color:#cfeeea;font-size:.85rem}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;color:var(--brand-2);font-weight:800;font-size:.82rem;
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.35;margin:.1rem 0 .8rem}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.45}
+.lead{color:var(--ink-2);font-size:1.02rem;margin:0}
+.bg-alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);border-color:#bfe0dc;box-shadow:0 16px 34px rgba(31,111,107,.16)}
+.card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.96rem}
+.ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:#e6f3f1;color:var(--brand);margin-bottom:.8rem;
+}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);margin-top:.9rem}
+.card-meta span{background:#f0f7f6;border-radius:8px;padding:.15rem .55rem}
+
+/* filter / list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 200px;min-width:180px;border:1px solid var(--line);border-radius:999px;
+  padding:.6rem 1.1rem;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.search-input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(43,163,155,.18)}
+.result-hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.camp-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.camp-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#dfe9e8}
+.camp-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.camp-card:hover figure img{transform:scale(1.06)}
+.camp-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.camp-body p{margin:0}
+.camp-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.85rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdeee3;border-color:var(--brand-3);color:#a35a12;font-weight:700}
+.act.saved{background:#e6f3f1;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.tag{font-size:.78rem;color:var(--brand);background:#e6f3f1;border-radius:8px;padding:.1rem .5rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border-radius:16px;padding:1.3rem;border:1px solid var(--line);position:relative}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:#b8d8d4;font-size:1.4rem;display:block;margin-bottom:.3rem;
+}
+.step h3{margin:0 0 .4rem}
+.step p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* quote / story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-grid figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.quote{
+  background:linear-gradient(140deg,#1f6f6b,#2ba39b);color:#eafaf8;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.quote p{margin:.3rem 0 0;color:#dcf3f0}
+.quote b{color:#ffd7a6}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfe0dc;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;color:var(--ink-2);font-size:.96rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#12433f,#1f6f6b);
+  color:#eafaf8;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 44px rgba(18,67,63,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cdece8;max-width:42rem;margin:0 auto 1.5rem}
+.cta-form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  border:0;border-radius:12px;padding:.85rem 1.1rem;min-width:240px;font-size:.96rem;color:var(--ink);
+}
+.form-msg{margin-top:1rem;font-size:.92rem;color:#ffd7a6;min-height:1.4em}
+
+/* footer */
+.site-footer{background:#123330;color:#bfdedb;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9cfcb;margin:.3rem 0}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#cfe9e6}
+.site-footer a:hover{color:#ffd7a6}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb6b2;
+}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;
+  background:#123330;color:#eafaf8;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:none;
+  box-shadow:0 10px 22px rgba(31,111,107,.4);z-index:70;
+}
+.backtop.show{display:grid;place-items:center}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,51,48,.6);display:none;place-items:center;
+  padding:1.2rem;z-index:90;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:.4}to{transform:none;opacity:1}}
+.modal-box h3{font-size:1.2rem;margin-bottom:.6rem}
+.modal-box p{color:var(--ink-2);font-size:.95rem}
+.modal-close{margin-top:1.1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.65rem 1.3rem;cursor:pointer;font-weight:700}
+.field{display:block;margin-bottom:.9rem;font-size:.9rem;color:var(--ink-2)}
+.field input,.field select{width:100%;margin-top:.35rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.95rem;color:var(--ink)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;gap:.2rem;
+    box-shadow:0 14px 26px rgba(31,111,107,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .header-cta{order:-1}
+  .grid-3,.grid-2,.steps,.story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .cta-band{padding:2rem 1.2rem}
+  .cta-form input{min-width:100%}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"疯狂家族俱乐部",
+  "url":"https://www.fengkuangjiazhu.com/",
+  "description":"疯狂家族俱乐部是面向家庭的成长社群，提供亲子活动、家长课堂、城市探索与家庭手作营期。",
+  "foundingDate":"2016",
+  "areaServed":"华东、华南、华北主要城市",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"会员咨询",
+    "telephone":"+86-400-820-1688",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="疯狂家族俱乐部首页">
+      <span class="logo-mark" aria-hidden="true">疯</span>
+      <span>疯狂家族俱乐部</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" aria-current="page">品牌介绍</a>
+      <a href="#programs">成长营期</a>
+      <a href="#community">家庭社群</a>
+      <a href="#story">家庭故事</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入方式</a>
+    </nav>
+    <button class="header-cta" id="openJoin">预约体验</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-tags">
+            <span>亲子活动</span><span>家长课堂</span><span>城市探索</span><span>家庭手作</span>
+          </div>
+          <h1>疯狂家族俱乐部<span>把陪伴变成每个家庭的日常习惯</span></h1>
+          <p class="hero-lead">疯狂家族俱乐部是一个以家庭为单位的成长社群。我们用真实的城市、真实的合作与真实的对话，把亲子活动做成可持续的长期陪伴，而不只是一次热闹的周末。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#programs">查看成长营期</a>
+            <a class="btn btn-ghost" href="#join">了解加入方式</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="疯狂家族俱乐部的家庭在户外草地上进行亲子活动合影">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div><b>10年</b><small>持续运营的家庭社群</small></div>
+        <div><b>28城</b><small>城市落地营期网络</small></div>
+        <div><b>1.6万</b><small>注册会员家庭</small></div>
+        <div><b>4.9分</b><small>家庭满意度回访</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2>疯狂家族俱乐部是什么样的社群</h2>
+        <p class="lead">我们不售卖一次性门票，而是经营一个家庭能够长期停留的场域。疯狂家族俱乐部的每一项活动都围绕三件事展开：孩子被看见、家长被理解、家庭关系被重新训练。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>以真实的城市为课堂</h3>
+          <p>疯狂家族俱乐部的城市探索项目带孩子走进菜市场、消防站、老街区与博物馆后台，用真实的协作任务替代讲解式参观，让孩子在具体问题里学会提问和决策。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗣️</div>
+          <h3>家长也需要被支持</h3>
+          <p>我们为家长开设情绪沟通、家庭会议、屏幕时间管理等工作坊。疯狂家族俱乐部相信，家庭氛围的改变从家长的一句新话术开始，而不是从孩子的自觉开始。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>长周期而非一次性</h3>
+          <p>每个主题营期建议连续参与四到八周，让行为形成回路。疯狂家族俱乐部的营期设计遵循由易到难的节奏，让家庭在重复中沉淀出属于自己的相处方式。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>小而稳定的社群单元</h3>
+          <p>每期营期控制在六到十组家庭，老朋友优先续期。疯狂家族俱乐部鼓励家庭之间形成稳定互动，一次活动结束后依然在社群里保持联系。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📣</div>
+          <h3>由家庭团长共同决定</h3>
+          <p>疯狂家族俱乐部推行家庭团长机制：老会员可以申请成为团长，参与选题投票、场地踩点与新家庭结对，让社群的方向由参与者共同决定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📘</div>
+          <h3>每一次活动都有记录</h3>
+          <p>疯狂家族俱乐部为每个家庭保留成长档案：活动记录、孩子作品、家长反馈复盘。一年下来，你能清楚看到家庭关系的变化轨迹，而不只是几张照片。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Programs</span>
+        <h2>疯狂家族俱乐部成长营期一览</h2>
+        <p class="lead">按主题筛选，或直接搜索城市与关键词。每个营期都包含活动、家长课堂与社群复盘三部分，可单次体验，也可整期报名。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="营期筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市探索</button>
+        <button class="chip" data-filter="hand" aria-pressed="false">家庭手作</button>
+        <button class="chip" data-filter="parent" aria-pressed="false">家长课堂</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">户外挑战</button>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索城市、主题或关键词，如 杭州、沟通…" aria-label="搜索营期">
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 7 个营期可报名</p>
+
+      <div class="grid grid-3" id="campList">
+        <article class="card camp-card" data-cat="city" data-key="杭州 城市探索 菜市场 决策">
+          <figure><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="疯狂家族俱乐部的孩子在杭州菜市场完成城市探索任务" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">城市探索</span>
+            <h3>菜市场经济学：六组家庭的周日预算挑战</h3>
+            <p>给孩子一笔固定预算和一张任务卡，在真实摊位前完成询价、比价与搭配。疯狂家族俱乐部按周设置难度，家长只做观察记录。</p>
+            <div class="card-meta"><span>杭州</span><span>周日 9:30</span><span>4周 / 6组家庭</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">128</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="hand" data-key="上海 家庭手作 木工 亲子">
+          <figure><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="亲子在疯狂家族俱乐部手作营中共同制作木制收纳盒" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">家庭手作</span>
+            <h3>一张小凳子的诞生：亲子木工六节课</h3>
+            <p>从量尺、打磨到上蜡，孩子负责设计与组装，家长负责安全与协作。疯狂家族俱乐部把工具使用作为家庭信任的练习场。</p>
+            <div class="card-meta"><span>上海</span><span>周六 14:00</span><span>6周 / 8组家庭</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">96</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="parent" data-key="北京 家长课堂 沟通 情绪">
+          <figure><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="家长课堂中家长们围坐讨论家庭沟通方式的场景" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">家长课堂</span>
+            <h3>不吼不劝：家庭对话的四步练习</h3>
+            <p>围绕作业、屏幕时间和冲突，疯狂家族俱乐部的家长课堂提供可直接使用的话术卡与复盘表，每次课后留下一项家庭小约定。</p>
+            <div class="card-meta"><span>北京</span><span>周三 19:30</span><span>5周 / 线上+线下</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">203</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="outdoor" data-key="南京 户外挑战 登山 协作">
+          <figure><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=70" alt="疯狂家族俱乐部家庭成员在户外徒步中互相协助" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">户外挑战</span>
+            <h3>六公里亲子徒步：路线由孩子来决定</h3>
+            <p>孩子小组负责看图、分工与时间控制，家长承担补给与安全。疯狂家族俱乐部强调过程记录，最后一起复盘谁说了算、谁被忽略。</p>
+            <div class="card-meta"><span>南京</span><span>周日 8:00</span><span>单日 / 10组家庭</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">151</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="city" data-key="广州 城市探索 博物馆 提问">
+          <figure><img src="https://images.unsplash.com/photo-1566127992631-137a642a90f4?auto=format&fit=crop&w=700&q=70" alt="孩子在博物馆展柜前完成疯狂家族俱乐部的探索任务卡" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">城市探索</span>
+            <h3>博物馆提问课：把看展变成一场调查</h3>
+            <p>不看导览机，孩子先用任务卡提出问题，再去找证据。疯狂家族俱乐部的带队老师只做追问，把答案还给孩子。</p>
+            <div class="card-meta"><span>广州</span><span>周六 10:00</span><span>3周 / 8组家庭</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">118</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="hand" data-key="成都 家庭手作 面包 食物">
+          <figure><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="亲子在疯狂家族俱乐部的厨房里一起揉制面包面团" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">家庭手作</span>
+            <h3>一炉面包的分工手册：从揉面到分装</h3>
+            <p>孩子负责称量与塑形，家长负责温度与时间。疯狂家族俱乐部把厨房变成合作现场，最后每人带走一份手写分工表。</p>
+            <div class="card-meta"><span>成都</span><span>周日 15:00</span><span>2次 / 12组家庭</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">87</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card camp-card" data-cat="parent" data-key="深圳 家长课堂 家庭会议 孩子">
+          <figure><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="一家人围坐进行家庭会议并记录约定" loading="lazy" width="700" height="440"></figure>
+          <div class="camp-body">
+            <span class="tag">家长课堂</span>
+            <h3>家庭会议实操：让规则由全家一起写</h3>
+            <p>疯狂家族俱乐部提供会议流程卡、议题记录模板与冲突处理脚本，家长与孩子共同制定可执行的约定，并在一个月后回访执行率。</p>
+            <div class="card-meta"><span>深圳</span><span>周四 20:00</span><span>4周 / 小班</span></div>
+            <div class="camp-actions">
+              <button class="act like" type="button">👍 喜欢 <b class="n">174</b></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>疯狂家族俱乐部的社群结构</h2>
+        <p class="lead">很多家庭担心报名之后就被算法推着走。疯狂家族俱乐部用团长制与固定小组，让社群关系可预期、可沟通、可退出。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>注册家庭档案</h3>
+          <p>填写孩子年龄、家庭作息与关注点，疯狂家族俱乐部据此匹配营期，不做泛泛的统一体验。</p>
+        </div>
+        <div class="step">
+          <h3>加入固定小组</h3>
+          <p>每组六到十组家庭，组建时即确定年度活动节奏与沟通规则，减少反复磨合。</p>
+        </div>
+        <div class="step">
+          <h3>参与选题与踩点</h3>
+          <p>家庭团长参与下季活动投票与场地踩点，疯狂家族俱乐部的营期方向由会员共同决定。</p>
+        </div>
+        <div class="step">
+          <h3>年度复盘与续期</h3>
+          <p>每年一次家庭成长复盘，记录变化、保留成果，再决定下一年的参与方式。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card">
+          <h3>家庭团长机制</h3>
+          <p>会员连续参与两季后可申请成为团长，负责协调小组节奏、连接新老家庭、收集反馈。疯狂家族俱乐部为团长提供每季一次的线上训练与物料支持，团长不承担组织费用。</p>
+        </article>
+        <article class="card">
+          <h3>新家庭结对</h3>
+          <p>新加入的家庭会与一户老会员结对，前两次活动同组同行。疯狂家族俱乐部发现，化解陌生感最有效的方式是有一个人愿意反复解释规则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Stories</span>
+        <h2>来自疯狂家族俱乐部家庭的声音</h2>
+        <p class="lead">我们更愿意记录变化，而不是夸奖。以下是几个家庭在营期结束时的真实反馈整理。</p>
+      </div>
+      <div class="story-grid">
+        <div class="grid" style="gap:1.1rem">
+          <div class="quote">
+            <p><b>林女士，两个孩子，上海｜木工营</b></p>
+            <p>以前做活动都是我在旁边盯着，这次孩子自己打磨到第三遍还说不够平。疯狂家族俱乐部没有催进度，反而让他在重复里找到了耐心，这是我在家做不到的。</p>
+          </div>
+          <div class="quote">
+            <p><b>陈先生，一个孩子，杭州｜菜市场营</b></p>
+            <p>预算挑战那天，孩子第一次主动去问摊主价格。我站在三步之外，才发现自己平时抢答了太多。疯狂家族俱乐部的观察记录表提醒了我这一点。</p>
+          </div>
+          <div class="quote">
+            <p><b>周女士，两个家庭搭伴，北京｜家长课堂</b></p>
+            <p>最有用的是那四张话术卡。我们在家试了两周，吵架次数明显下降。疯狂家族俱乐部把方法做成了能贴在冰箱上的东西，而不是听完就忘的讲座。</p>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=70" alt="疯狂家族俱乐部的家庭在活动结束后一起复盘讨论" loading="lazy" width="800" height="560">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>加入疯狂家族俱乐部前常见的问题</h2>
+        <p class="lead">如果下面的问题没有覆盖你的情况，可以在页面底部留下联系方式，我们会在两个工作日内回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>疯狂家族俱乐部的活动适合什么年龄段的孩子？</summary>
+          <p>目前营期按 4–6 岁、7–9 岁、10–13 岁三个段位分别设计，同一场活动只编入相邻段位，避免节奏冲突。疯狂家族俱乐部不建议跨度过大的家庭强行同组，家长可以在报名时说明孩子特点，我们会给出匹配建议。</p>
+        </details>
+        <details>
+          <summary>家长需要全程陪同吗？</summary>
+          <p>城市探索与户外挑战要求至少一名家长随行，家长课堂则鼓励孩子同期参与另一侧的活动或由另一位家长照看。疯狂家族俱乐部希望家长既能到场，也有机会回到自己的角色里。</p>
+        </details>
+        <details>
+          <summary>单次体验和整期报名有什么区别？</summary>
+          <p>单次体验可以感受现场节奏与带队风格；整期报名包含连续的营期内容、家长课堂和社群复盘，并能获得结营记录。疯狂家族俱乐部建议先体验一次，再决定是否进入固定小组。</p>
+        </details>
+        <details>
+          <summary>如果临时缺席，可以补课或转场吗？</summary>
+          <p>可以。同一主题在多数城市会开设平行场次，提前 48 小时申请可免费转到其他场次；年度内可累计三次顺延名额。疯狂家族俱乐部的客服会在会员系统中保留你的排期余额。</p>
+        </details>
+        <details>
+          <summary>疯狂家族俱乐部的收费结构是怎样的？</summary>
+          <p>费用分为会员年费与单期营期费两部分。年费用于社群运营、团长支持与成长档案；营期费按城市与物料核算，开营前公示明细。疯狂家族俱乐部不设置任何强制消费与二次推销。</p>
+        </details>
+        <details>
+          <summary>如何成为家庭团长？</summary>
+          <p>连续参与两季、完成一次复盘记录的会员可提交申请，经所在小组推荐与线上沟通后即可加入。疯狂家族俱乐部会提供流程卡、物料清单与季度训练，团长可以随时退出。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>预约一次疯狂家族俱乐部的体验营期</h2>
+        <p>留下城市与联系方式，我们会把最近一期的开放式营期信息发给你。不催单，不推销，先来看看孩子在真实场景里的反应。</p>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="text" id="joinCity" name="city" placeholder="你所在的城市，例如 苏州" aria-label="所在城市" required>
+          <input type="tel" id="joinPhone" name="phone" placeholder="手机号码，用于发送营期信息" aria-label="手机号码" required>
+          <button class="btn btn-primary" type="submit">提交预约</button>
+        </form>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2.2rem">
+        <article class="card">
+          <h3>线下体验点</h3>
+          <p>疯狂家族俱乐部在杭州、上海、北京、南京、广州、成都、深圳设有常驻体验点，工作日可预约参观，建议提前一天联系。</p>
+        </article>
+        <article class="card">
+          <h3>咨询方式</h3>
+          <p>会员咨询电话 400-820-1688（工作日 9:30–18:30），或发送邮件至 hello@fengkuangjiazhu.com，我们会按城市转给对应区域负责人。</p>
+        </article>
+        <article class="card">
+          <h3>合作与共建</h3>
+          <p>欢迎学校、社区中心与场馆与疯狂家族俱乐部共建营期内容。我们更愿意做长周期项目，单次活动合作请说明人数与场地条件。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>疯狂家族俱乐部</h3>
+        <p>以家庭为单位的成长社群，用真实的城市与真实的协作，把陪伴变成可以延续的习惯。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#programs">成长营期</a></li>
+          <li><a href="#community">家庭社群</a></li>
+          <li><a href="#join">加入方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务城市</h3>
+        <ul>
+          <li>杭州 · 上海 · 北京</li>
+          <li>南京 · 广州 · 成都</li>
+          <li>深圳及周边城市</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系信息</h3>
+        <ul>
+          <li>电话：400-820-1688</li>
+          <li>邮箱：hello@fengkuangjiazhu.com</li>
+          <li>工作时间：周一至周五 9:30–18:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 疯狂家族俱乐部 保留所有权利</span>
+      <span><a href="#top">返回页面顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <h3 id="joinModalTitle">预约疯狂家族俱乐部体验营期</h3>
+    <p>填写下面的信息，我们会把最近的开放式营期与可体验的场次发给你。信息仅用于营期联络。</p>
+    <form id="modalForm">
+      <label class="field">孩子年龄段
+        <select id="modalAge">
+          <option>4–6 岁</option>
+          <option>7–9 岁</option>
+          <option>10–13 岁</option>
+        </select>
+      </label>
+      <label class="field">所在城市
+        <input type="text" id="modalCity" placeholder="例如 杭州" required>
+      </label>
+      <label class="field">手机号码
+        <input type="tel" id="modalPhone" placeholder="用于接收营期信息" required>
+      </label>
+      <button class="modal-close" type="submit">提交预约</button>
+    </form>
+    <button class="modal-close" type="button" id="closeModal" style="background:#e6f3f1;color:var(--brand)">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 营期筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = document.querySelectorAll('#campList .camp-card');
+  var hint = document.getElementById('resultHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.key + ' ' + card.innerText).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    hint.textContent = '共 ' + count + ' 个营期可报名' + (kw ? '（关键词：' + kw + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var v = parseInt(n.textContent, 10);
+      var on = btn.classList.toggle('liked');
+      n.textContent = on ? v + 1 : v - 1;
+      showToast(on ? '已为这个营期点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入我的家庭计划' : '已取消收藏');
+    });
+  });
+
+  /* 预约表单（底部） */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var city = document.getElementById('joinCity').value.trim();
+    var phone = document.getElementById('joinPhone').value.trim();
+    if(!city || !phone){
+      formMsg.textContent = '请填写城市与手机号码后再提交。';
+      return;
+    }
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      formMsg.textContent = '手机号码格式不太对，请检查后重试。';
+      return;
+    }
+    formMsg.textContent = '预约已收到，' + city + ' 区域的营期信息将发送到你的手机。';
+    joinForm.reset();
+    showToast('预约提交成功');
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeModal = document.getElementById('closeModal');
+  function openM(){ modal.classList.add('open'); document.getElementById('modalCity').focus(); }
+  function closeM(){ modal.classList.remove('open'); }
+  openJoin.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeM(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeM(); });
+
+  document.getElementById('modalForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var city = document.getElementById('modalCity').value.trim();
+    var phone = document.getElementById('modalPhone').value.trim();
+    if(!city || !phone){
+      showToast('请完整填写城市与手机号码');
+      return;
+    }
+    closeM();
+    showToast('已记录预约，客服将联系你');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
